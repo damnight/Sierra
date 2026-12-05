@@ -21,6 +21,7 @@ Ein halbes dutzend Ingenieure der lokalen [[Das Nordfort#Arktischen Akademie|Ark
 
 #### Die Wache der Sieben
 Die [[Das Nordfort#Die Wache der Sieben|Wache der Sieben]] bilden den Kern der Leibwache für die Expedition. Je Verein wurden zwischen drei bis sieben starke Krieger mitgeschickt, um die Expedition zu beschützen.
+Leif Lirien, ein großer starker Elf, der sich in der Wache des Hauses des Luchses bewiesen hat (Ranger, Scouts, Expeditionen), leitet die sieben Häuser als unabhängiger Hauptmann.
 
 #### Logistiker
 Für die Expedition wurden diverse Logistiker primär aus den Gilden des Nordforts mitgeschickt. Sie bauen die Zelte, kochen Rationen, bringen medizinische Expertise und viele andere Fähigkeiten mit, um solch eine Expedition zu unterstützen.
